@@ -1,0 +1,32 @@
+h2{
+  color: blue;
+  text-decoration: underline;
+}
+ol{
+  color: cadetblue;
+}
+.blog{
+  background-color: aqua;
+  border: 10px solid blueviolet;
+  width: 30%;
+  margin: 30px;
+  padding: 6px;
+  box-shadow: 10px 10px 10px burlywood;
+}
+.proo{
+  border: 2px solid yellowgreen;
+  display:inline-block;
+}
+.pop{
+  color: brown;
+}
+.man{
+  color: crimson;
+  height: 250px;
+  background-image: url("anna-tukhfatullina-food-photographer-stylist-Mzy-OjtCI70-unsplash.jpg");
+  background-size: cover;
+  background-repeat: repeat-x;
+}
+.dog{
+  color: darkred;
+}

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mixed Selectors</title>
+  <style>
+    *{
+      /* margin: 0; */
+    }
+    .red{
+      color: blue;
+    }
+    .blue{
+      color: crimson;
+    }
+    .holud,.yellow{
+      color: coral;
+      background-color: blanchedalmond;
+      width: 30%;
+    }
+    .bold{
+      font-weight: bold;
+    }
+    input[type="password"]{
+      color: darkred;
+    }
+    span{
+      color: black;
+    }
+    .opps{
+      color: blue;
+    }
+    #girl{
+      color: crimson;
+    }
+    #human{
+      color: darkolivegreen;
+    }
+  </style>
+</head>
+<body>
+  <h3>Explore Mixed Selectors</h3>
+  <p class="red">My first line css</p>
+  <p class="blue">My second <span>line css</span></p>
+  <p class="yellow bold">My third line css</p>
+  <p class="yellow">My forth line css</p>
+  <p style="color: aqua;">My fifth line css</p>
+  <ol>
+    <li class="red">Id selector</li>
+    <li class="red">Class selector</li>
+    <li class="holud bold">Tag or Element selector</li>
+    <li><span class="opps">Universal</span> selector</li>
+    <li id="girl">grouping selector</li>
+  </ol>
+  <h2 id="human">Attribute selector use</h2>
+  <form>
+    <input type="text" placeholder="Your name">
+    <input type="password" placeholder="Your Password">
+  </form>
+</body>
+</html>
