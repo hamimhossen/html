@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Fill up the form</title>
+        <style>
+            label {
+                display: block;
+                margin: 10px;
+            }
+            fieldset {
+                width: 50%;
+            }
+        </style>
+    </head>
+    <body>
+        <header></header>
+        <main>
+            <section>
+                <h2>Please fill up the form</h2>
+                <form>
+                    <label for="name"
+                        >Your Name:
+                        <input type="text" placeholder="Your Name" />
+                    </label>
+                    <label for="email"
+                        >Your Email:
+                        <input type="text" placeholder="Your Email" />
+                    </label>
+                    <label for="phone"
+                        >Your Phone:
+                        <input type="text" placeholder="Your Phone" />
+                    </label>
+                    <br />
+                    <fieldset>
+                        <legend>Pick One Food</legend>
+                        <label for="rice">
+                            <input type="radio" name="food" id="" />Rice
+                        </label>
+                        <label for="burger">
+                            <input type="radio" name="food" id="" />Burger
+                        </label>
+                        <label for="chicken">
+                            <input type="radio" name="food" id="" />Chicken
+                        </label>
+                    </fieldset>
+                    <br />
+                    <fieldset>
+                        <legend>Pick One Or More Colors</legend>
+                        <label for="white">
+                            <input type="checkbox" name="colors" id="" />White
+                        </label>
+                        <label for="black">
+                            <input type="checkbox" name="colors" id="" />Black
+                        </label>
+                        <label for="orange">
+                            <input type="checkbox" name="colors" id="" />Orange
+                        </label>
+                    </fieldset>
+                    <br />
+                    <input type="reset" value="Reset" />
+                    <input type="submit" value="Submit" />
+                </form>
+            </section>
+        </main>
+        <footer></footer>
+    </body>
+</html>
